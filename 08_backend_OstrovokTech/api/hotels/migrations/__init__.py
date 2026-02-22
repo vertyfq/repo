@@ -1,0 +1,1 @@
+# Migrations for hotels app
